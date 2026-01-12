@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clima — Open‑Meteo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="clouds">
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+    </div>
+    <div class="rain"></div>
+  </div>
+
+  <main class="container">
+    <header class="header">
+      <h1>Clima</h1>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Buscar cidade (ex.: São Paulo)" />
+        <button id="btn-search">Buscar</button>
+        <button id="btn-locate" title="Usar minha localização">📍</button>
+      </div>
+    </header>
+
+    <section id="result" class="result hidden">
+      <div class="current" id="current">
+        <div class="meta">
+          <h2 id="place">—</h2>
+          <p id="time">—</p>
+        </div>
+        <div class="weather">
+          <div id="icon" class="icon">❓</div>
+          <div class="temps">
+            <div id="temperature" class="temp">--°C</div>
+            <div id="description" class="desc">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="forecast" id="forecast">
+        <!-- cards serão inseridos via JS -->
+      </div>
+    </section>
+
+    <div id="message" class="message"></div>
+
+    <footer class="footer">
+      <small>Dados por <a href="https://open-meteo.com/" target="_blank">Open‑Meteo</a></small>
+    </footer>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
